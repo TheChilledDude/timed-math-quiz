@@ -37,10 +37,14 @@ A Python project that generates random arithmetic problems and times how long it
 ## Example Output
 
 '''
+
 Press Enter to start
+
 --------
 Problem #1 4 + 15 = 19
+
 Problem #2 16 * 4 = 64
+
 ...
 --------
 Nice work! You finished in 38.62 seconds!
