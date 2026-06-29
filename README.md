@@ -6,7 +6,7 @@ A Python project that generates random arithmetic problems and times how long it
 
 - Generates 10 random math problems
 - Uses addition, subtraction, multiplication, and division
-- Records how long it take to complete the quiz
+- Records how long it takes to complete the quiz
 - Continues asking a question until the correct answer is entered
 - Displays your final score out of 10
   
