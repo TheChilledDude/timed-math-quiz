@@ -41,9 +41,9 @@ A Python project that generates random arithmetic problems and times how long it
 Press Enter to start
 
 --------
-Problem #1 4 + 15 = 19
+Problem #1 4 + 5 = 9
 
-Problem #2 16 * 4 = 64
+Problem #2 6 * 4 = 24
 
 ...
 --------
